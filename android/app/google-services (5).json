@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "754813231565",
+    "project_id": "takehome-a4fae",
+    "storage_bucket": "takehome-a4fae.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:754813231565:android:de7b325e67be43dab8e484",
+        "android_client_info": {
+          "package_name": "testhome.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABE4xnIi3cQgyDm-4uoD48oLTrnxfeSII"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
